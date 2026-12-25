@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="美業預約系統：手上在做客人的頭，預約自己排好" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-a63a5e?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Salon booking and membership demo: per-stylist scheduling, auto-rebooking and commissions.</sub></p>
+<!-- 門面結束 -->
+
 # tw-beauty-booking｜美業預約與會員關係系統（示範）
 
 給美髮、美甲、美睫、美容工作室看的「可以自己按」的示範。純前端、免安裝、免帳號、免伺服器；所有店家、設計師、客人、電話都是**虛構假資料**，所有「發送 LINE」只在頁面內模擬，**不會真的發出訊息**。
@@ -5,6 +13,14 @@
 > 線上試用：公開並開啟 GitHub Pages 後為 `https://larryveryhandsome.github.io/tw-beauty-booking/`
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 解決什麼問題
 
